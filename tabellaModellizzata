@@ -1,0 +1,24 @@
+dati tabella:
+
+ID                          VARCHAR()       PK, AUTO_INCREMENT
+
+MARCHIO                     VARCHAR()       NOTNULL
+
+MODELLO                     VARCHAR()       NOTNULL
+
+ANNO DI IMMATRICOLAZIONE    YEAR            NOTNULL
+
+CHILOMETRI PERCORSI         MEDIUMINT       NOTNULL
+
+TIPO DI CARBURANTE          VARCHAR()       NOTNULL
+
+TIPO DI CAMBIO              CHAR(10)        NOTNULL
+
+OPTIONAL                    TEXT            NOTNULL
+
+DECRIZIONE                  TEXT            NOTNULL
+
+PREZZO                      MEDIUMINT       NOTNULL
+
+VENDUTA                     VARCHAR(11)     NOTNULL, DEFAULT(DISPONIBILE)
+
